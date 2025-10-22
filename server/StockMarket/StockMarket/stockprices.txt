@@ -1,0 +1,10 @@
+{"Symbol":"PETR4","Price":100}
+{"Symbol":"PETR4","Price":101}
+{"Symbol":"ABC4","Price":70}
+{"Symbol":"ABC4","Price":70}
+{"Symbol":"PETR4","Price":100}
+{"Symbol":"PETR4","Price":101}
+{"Symbol":"ABC4","Price":70}
+{"Symbol":"ABC4","Price":70}
+{"Symbol":"ABC4","Price":70}
+{"Symbol":"ABC4","Price":70}
